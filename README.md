@@ -1,10 +1,8 @@
-<!-- 💼 PADALINGAM S - Modernized Full GitHub Profile README -->
-
-# 👋 Hi, I'm PADALINGAM S  
+# 👋 Hi, I'm HARI SIVA M  
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=3ECF8E&center=true&vCenter=true&width=600&lines=Cyber+Security+Student;Python+Developer;Linux+Practitioner;Creative+Designer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=3ECF8E&center=true&vCenter=true&width=600&lines=Cyber+Security+Student;C%2B%2B+Programmer;DSA+Enthusiast;Cryptography+Learner" alt="Typing SVG" />
   </a>
 </p>
 
@@ -12,65 +10,47 @@
 
 ## 👨‍💻 About Me  
 
-I’m a Cyber Security student with a strong foundation in Python development and Linux systems, driven by a passion for building solutions that are secure, efficient, and elegant.
+I’m a Computer Science student specializing in Cyber Security with a strong foundation in C++, C, and Java. I am passionate about building secure, efficient, and well-structured solutions.
 
-Alongside security and development, I actively explore creative design, blending aesthetics with functionality to craft experiences that are not only reliable but visually engaging. I enjoy working at the intersection of technology, security, and design, where clean code meets thoughtful visuals.
+I actively explore cryptography, cloud security, and secure coding practices while continuously improving my problem-solving skills through Data Structures & Algorithms. I am also interested in AI tools and prompt engineering, learning how automation can solve real-world challenges.
 
-🎓 Pursuing B.E. in Cyber Security
+🎓 Pursuing B.E. in Cyber Security  
 
-💻 Proficient in Python, Java, C, JavaScript, Dart, Linux, and Web Technologies
+💻 Skilled in C++, C, Java, Linux, and Core Programming Concepts  
 
-🎨 Exploring Creative UI/UX & Visual Design
+🔐 Interested in Cryptography, Cloud Security & Secure System Design  
 
-📫 Reach me at padalingams23cys@srishakthi.ac.in
+📫 Reach me at 727823tucy017@skct.edu.in  
 
 ---
 
 ## 💻 Programming Languages  
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,dart" /><br><br>
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white&style=for-the-badge"/>
+  <img src="https://skillicons.dev/icons?i=cpp,c,java" />
 </p>
 
 ---
 
-## 🌐 Web Development  
+## 🧠 Core Concepts  
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,flutter,firebase" /><br><br>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black&style=for-the-badge"/>
-</p>
+- Data Structures & Algorithms  
+- Cryptography Fundamentals  
+- Secure Coding Practices  
+- Problem Solving  
 
 ---
-## 🎨 Design Tools  
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=photoshop,illustrator,figma" /><br><br>
-
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?logo=adobephotoshop&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?logo=adobeillustrator&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=for-the-badge"/>
-</p>
-
----
-
 
 ## ⚙️ Tools & Platforms  
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nmap,wireshark,docker,jenkins" /><br><br>
-  <img src="https://img.shields.io/badge/Nmap-0C0C0C?logo=nmap&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Wireshark-0078D7?logo=wireshark&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white&style=for-the-badge"/>
+  <img src="https://skillicons.dev/icons?i=git,github,linux" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-2A2A2A?style=for-the-badge&logo=metasploit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </p>
 
 ---
@@ -79,30 +59,23 @@ Alongside security and development, I actively explore creative design, blending
 
 - 🔐 Application Security  
 - 🕵️ Penetration Testing & Ethical Hacking  
-- 🎨 Creative UI/UX & Visual Design  
-- 🖌️ Design Thinking & User-Centered Interfaces  
-
+- ☁️ Cloud Security  
+- 🤖 AI Tools & Prompt Engineering  
 
 ---
 
 ## 🔗 Connect With Me  
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/padalingam-4648s4648" target="_blank">
+  <a href="https://www.linkedin.com/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
-  <a href="mailto:padalingams23cys@srishakthi.ac.in" target="_blank">
+  <a href="mailto:727823tucy017@skct.edu.in" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 
-  <a href="https://github.com/padalingam4648-atman" target="_blank">
+  <a href="https://github.com/" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://farceur-portfolio.netlify.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7"/>
-  </a>
-  <a href="https://leetcode.com/u/farceur_artiste/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
 </p>
